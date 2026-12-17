@@ -1,5 +1,5 @@
 {
-    "version": "3.6.0",
+    "version": "3.6.1",
     "description": "This tool helps you to unlock the 60 fps limit in the game.",
     "homepage": "https://github.com/34736384/genshin-fps-unlock",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/34736384/genshin-fps-unlock/releases/download/v3.6.0/unlockfps_nc_signed.exe",
-            "hash": "3a0c11f33752703007641f032a4760aabcf7eb3ad6ea7b8cd69a3ed01194e0f8"
+            "url": "https://github.com/34736384/genshin-fps-unlock/releases/download/v3.6.1/unlockfps_nc_signed.exe",
+            "hash": "9112fbe64c1cba4a1537c4467ad153d9d37b2d50fad5a70de6a10cb8f09bbf8d"
         }
     },
     "pre_install": [
