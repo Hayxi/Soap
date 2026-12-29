@@ -1,10 +1,10 @@
 {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "description": "Comic and Manga reader, written with Node.js and using Electron",
     "homepage": "https://github.com/ollm/OpenComic",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-Folder-Portable-2.0.1.7z",
-    "hash": "e04d817b32046b38fb32ba3a28cbbc0f339b407a20a6e81edfc9dd767a111776",
+    "url": "https://github.com/ollm/OpenComic/releases/download/v2.0.2/OpenComic-Folder-Portable-2.0.2.7z",
+    "hash": "94080ccd7dd5000d1c1dcbaa7677bc88bb250277f47d409b51d6342c89135b32",
     "shortcuts": [
         [
             "opencomic.exe",
